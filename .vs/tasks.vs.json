@@ -1,0 +1,10 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "task-02_xml_and_json",
+      "appliesTo": "/",
+      "type": "launch"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<!ELEMENT mobiles (mobile+)>
+<!ELEMENT mobile (company, model, price, accessories)>
+<!ELEMENT company (#PCDATA)>
+<!ELEMENT model (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+<!ELEMENT accessories (#PCDATA)>
+<!ATLIST model type CDATA "camera">
+<!ELEMENT hp "head phones">
+<!ELEMENT ch "charger">
+<!ELEMENT sk "starter kit">
